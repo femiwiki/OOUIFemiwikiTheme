@@ -3,7 +3,7 @@
 	"description": "OOUI Femiwiki Theme",
 	"license": "MIT",
 	"require-dev": {
-		"mediawiki/mediawiki-codesniffer": "52.0.1"
+		"mediawiki/mediawiki-codesniffer": "52.0.2"
 	},
 	"scripts": {
 		"fix": "phpcbf",
